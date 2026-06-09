@@ -77,3 +77,4 @@ No code change or restart needed — edits are picked up on the next **Fetch new
 ## Cost
 
 Each 20-article run costs roughly a fraction of a cent on the lightweight default models (Gemini 2.5 Flash, GPT-4o-mini, DeepSeek-chat). Results are cached on disk for 14 days, so re-fetching the same articles is free.
+# newsletterResponsible
