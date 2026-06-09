@@ -1,0 +1,16 @@
+{
+  "category": "Research & Frameworks",
+  "key_signal": "Anthropic Red has released the LLM ATT&CK Navigator, a framework for mapping and understanding AI-enabled cyber threats.",
+  "what_changed": "The LLM ATT&CK Navigator provides a structured approach to categorize and visualize attack techniques that leverage large language models (LLMs) in cyber operations. This framework helps identify new threat vectors and potential vulnerabilities arising from the integration of AI into enterprise systems.",
+  "why_it_matters": "The proliferation of LLMs introduces novel attack surfaces and sophisticated threat capabilities, making traditional cybersecurity frameworks insufficient. A dedicated framework like the LLM ATT&CK Navigator is crucial for organizations to proactively identify, assess, and mitigate AI-specific cyber risks. This directly impacts model risk management and the need for robust lifecycle controls for AI systems, especially those with agentic capabilities.",
+  "action_implications_for_ey": "EY should integrate insights from the LLM ATT&CK Navigator into its cyber risk and AI governance frameworks, particularly for clients deploying generative AI. This includes developing specific controls for prompt injection, data poisoning, and supply chain vulnerabilities. EY's red teaming services should incorporate these attack vectors to validate client defenses. We should also consider how these threats impact sector-specific deployments, especially in critical infrastructure and financial services, where the impact of cyberattacks is amplified.",
+  "tags": [
+    "cybersecurity",
+    "LLM evaluation",
+    "red teaming",
+    "risk management",
+    "generative AI",
+    "critical infrastructure"
+  ],
+  "confidence": "medium"
+}

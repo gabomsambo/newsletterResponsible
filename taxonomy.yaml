@@ -1,0 +1,39 @@
+categories:
+  - name: Strategy & Operating Model
+    description: How organizations are structuring AI strategy, target operating models, accountability lines, and embedding RAI into enterprise processes.
+  - name: Regulatory & Policy
+    description: Formal regulation, statutes, enforcement actions, standards bodies output (EU AI Act, NIST, ISO/IEC, OECD), and government policy direction.
+  - name: Industry Best Practice
+    description: Sector-specific frameworks, voluntary standards, association guidance (e.g., FS regulators, healthcare bodies, energy consortia).
+  - name: Market & Competitor
+    description: Major AI vendor moves, Big-4 and consultancy positioning, enterprise adoption signals, and product launches relevant to RAI tooling.
+  - name: Research & Frameworks
+    description: Academic publications, think-tank reports, new methodologies, benchmark releases, and conceptual frameworks for RAI.
+  - name: Risk & Incident
+    description: AI failures, model incidents, harms, lawsuits, public controversies, and post-mortems carrying lessons for governance.
+
+tags_hint:
+  - governance
+  - agentic AI
+  - frontier risk
+  - EU AI Act
+  - NIST AI RMF
+  - ISO/IEC
+  - OECD
+  - model risk management
+  - lifecycle controls
+  - monitoring
+  - validation
+  - red teaming
+  - fairness
+  - privacy
+  - explainability
+  - financial services
+  - healthcare
+  - energy
+  - public sector
+  - critical infrastructure
+  - generative AI
+  - LLM evaluation
+  - copyright
+  - data provenance

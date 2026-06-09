@@ -1,0 +1,32 @@
+defaults:
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  fuzzy_dedup_threshold: 85
+  global_keywords:
+    - "AI"
+    - "artificial intelligence"
+    - "machine learning"
+    - "responsible AI"
+    - "AI governance"
+    - "AI safety"
+    - "model risk"
+    - "EU AI Act"
+    - "NIST AI"
+    - "AI ethics"
+    - "algorithmic"
+    - "generative AI"
+
+sources:
+  - {name: "NIST",                   tier: 1, type: feed,        url: "https://www.nist.gov/news-events/news/rss.xml",                        default_category: "Regulatory & Policy",   keyword_filter: true,  max_items: 10}
+  - {name: "FTC",                    tier: 1, type: feed,        url: "https://www.ftc.gov/feeds/press-release.xml",                          default_category: "Regulatory & Policy",   keyword_filter: true,  max_items: 10}
+  - {name: "EU Commission",          tier: 1, type: feed,        url: "https://digital-strategy.ec.europa.eu/en/rss.xml",                     default_category: "Regulatory & Policy",   keyword_filter: false, max_items: 10}
+  - {name: "EU AI Act tracker",      tier: 1, type: feed,        url: "https://artificialintelligenceact.eu/feed/",                           default_category: "Regulatory & Policy",   keyword_filter: false, max_items: 10}
+  - {name: "UK AISI",                tier: 1, type: feed,        url: "https://www.gov.uk/government/organisations/ai-safety-institute.atom", default_category: "Regulatory & Policy",   keyword_filter: false, max_items: 10}
+  - {name: "OECD.AI",                tier: 1, type: gnews_site,  domain: "oecd.ai",                                                           default_category: "Regulatory & Policy",   keyword_filter: false, max_items: 5}
+  - {name: "OpenAI",                 tier: 2, type: feed,        url: "https://openai.com/news/rss.xml",                                      default_category: "Market & Competitor",   keyword_filter: false, max_items: 10}
+  - {name: "DeepMind",               tier: 2, type: feed,        url: "https://deepmind.google/blog/rss.xml",                                 default_category: "Market & Competitor",   keyword_filter: false, max_items: 10}
+  - {name: "Anthropic",              tier: 2, type: gnews_site,  domain: "anthropic.com",  query_extra: "safety OR policy OR governance OR alignment", default_category: "Market & Competitor", keyword_filter: false, max_items: 5}
+  - {name: "Microsoft Research",     tier: 2, type: feed,        url: "https://www.microsoft.com/en-us/research/feed/",                       default_category: "Research & Frameworks", keyword_filter: true,  max_items: 10}
+  - {name: "Microsoft AI blog",      tier: 2, type: feed,        url: "https://blogs.microsoft.com/ai/feed/",                                 default_category: "Market & Competitor",   keyword_filter: false, max_items: 10}
+  - {name: "McKinsey Insights",      tier: 4, type: feed,        url: "https://www.mckinsey.com/insights/rss",                                default_category: "Market & Competitor",   keyword_filter: true,  max_items: 5}
+  - {name: "AI Incident Database",   tier: 5, type: feed,        url: "https://incidentdatabase.ai/rss.xml",                                  default_category: "Risk & Incident",       keyword_filter: false, max_items: 10}
+  - {name: "Google News (default)",  tier: 3, type: gnews_query, query: null,                                                                 default_category: null,                    keyword_filter: false, max_items: 20}

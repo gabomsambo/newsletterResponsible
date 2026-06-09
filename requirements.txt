@@ -1,0 +1,11 @@
+feedparser>=6.0.11,<7
+streamlit>=1.40,<2
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+lxml>=5.3,<6
+googlenewsdecoder>=0.1.7,<0.2
+litellm>=1.55,<2
+pydantic>=2.9,<3
+python-dotenv>=1.0,<2
+pyyaml>=6.0,<7
+rapidfuzz>=3.10,<4
